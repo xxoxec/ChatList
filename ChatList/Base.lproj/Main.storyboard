@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="7f0-Hl-YqI">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Chat List View Controller-->
+        <scene sceneID="Wcr-dN-7rT">
+            <objects>
+                <viewController storyboardIdentifier="ChatListViewController" id="7f0-Hl-YqI" customClass="ChatListViewController" customModule="ChatList" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gPs-n4-Q7F">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" misplaced="YES" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="Yjo-zN-iZs">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="753"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Cpk-3s-aTr">
+                                    <size key="itemSize" width="393" height="146"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <cells>
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ChatListCollectionViewCell" id="xmh-iH-OWb" customClass="ChatListCollectionViewCell" customModule="ChatList" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="146"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="08S-XI-RUa">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="146"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="I07-2K-3Kw">
+                                                    <rect key="frame" x="16" y="33" width="80" height="80"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="80" id="Kzx-w1-F4L"/>
+                                                        <constraint firstAttribute="width" constant="80" id="TRc-1o-mAi"/>
+                                                    </constraints>
+                                                </imageView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="이름" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6aI-ws-D7N">
+                                                    <rect key="frame" x="119" y="35" width="89" height="39"/>
+                                                    <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="250" text="대화내용" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="I5x-uN-MLO">
+                                                    <rect key="frame" x="115.99999999999999" y="64.333333333333329" width="62.333333333333329" height="21.666666666666671"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                                    <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Aug 2" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mwe-Rj-A4J">
+                                                    <rect key="frame" x="330" y="62.333333333333336" width="47" height="21.666666666666664"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                                    <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="I5x-uN-MLO" firstAttribute="top" secondItem="6aI-ws-D7N" secondAttribute="bottom" constant="5" id="FLt-wt-Igq"/>
+                                                <constraint firstAttribute="trailing" secondItem="Mwe-Rj-A4J" secondAttribute="trailing" constant="16" id="Uv0-dA-ohC"/>
+                                                <constraint firstItem="I07-2K-3Kw" firstAttribute="centerY" secondItem="08S-XI-RUa" secondAttribute="centerY" id="c3L-TJ-QM9"/>
+                                                <constraint firstItem="6aI-ws-D7N" firstAttribute="leading" secondItem="I07-2K-3Kw" secondAttribute="trailing" constant="20" id="rKg-CM-0U6"/>
+                                                <constraint firstItem="Mwe-Rj-A4J" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="I5x-uN-MLO" secondAttribute="trailing" constant="10" id="rXX-aR-p2r"/>
+                                                <constraint firstItem="Mwe-Rj-A4J" firstAttribute="centerY" secondItem="08S-XI-RUa" secondAttribute="centerY" id="tNh-Oo-dxB"/>
+                                                <constraint firstItem="I5x-uN-MLO" firstAttribute="leading" secondItem="6aI-ws-D7N" secondAttribute="leading" id="vuh-wY-sBL"/>
+                                                <constraint firstItem="6aI-ws-D7N" firstAttribute="top" secondItem="I07-2K-3Kw" secondAttribute="top" id="wGV-NQ-yan"/>
+                                                <constraint firstItem="I07-2K-3Kw" firstAttribute="leading" secondItem="08S-XI-RUa" secondAttribute="leading" constant="16" id="xNB-dm-Kcx"/>
+                                            </constraints>
+                                        </collectionViewCellContentView>
+                                        <size key="customSize" width="393" height="146"/>
+                                        <connections>
+                                            <outlet property="chatLabel" destination="I5x-uN-MLO" id="z61-O8-MHX"/>
+                                            <outlet property="dateLabel" destination="Mwe-Rj-A4J" id="H3E-ck-bg2"/>
+                                            <outlet property="nameLabel" destination="6aI-ws-D7N" id="HZ0-K7-WpL"/>
+                                            <outlet property="thumbnail" destination="I07-2K-3Kw" id="stR-9g-CWb"/>
+                                        </connections>
+                                    </collectionViewCell>
+                                </cells>
+                            </collectionView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="IVt-hL-poe"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="IVt-hL-poe" firstAttribute="trailing" secondItem="Yjo-zN-iZs" secondAttribute="trailing" id="6ue-ra-bNl"/>
+                            <constraint firstItem="Yjo-zN-iZs" firstAttribute="leading" secondItem="IVt-hL-poe" secondAttribute="leading" id="Ak6-b6-EaX"/>
+                            <constraint firstItem="Yjo-zN-iZs" firstAttribute="bottom" secondItem="IVt-hL-poe" secondAttribute="bottom" constant="19" id="Xgr-EG-EEO"/>
+                            <constraint firstItem="IVt-hL-poe" firstAttribute="top" secondItem="Yjo-zN-iZs" secondAttribute="top" constant="68" id="mYu-FE-jRt"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="collectionView" destination="Yjo-zN-iZs" id="7wX-Xt-Rxz"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="bXZ-ih-qtw" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-142.74809160305344" y="111.9718309859155"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
